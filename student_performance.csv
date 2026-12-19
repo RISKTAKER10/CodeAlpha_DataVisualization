@@ -1,0 +1,12 @@
+
+Student_ID,Gender,Study_Hours,Attendance,Math_Score,English_Score,Science_Score
+1,Male,4,90,75,80,78
+2,Female,6,95,88,92,90
+3,Male,2,70,55,60,58
+4,Female,5,85,82,86,80
+5,Male,3,75,65,68,70
+6,Female,7,98,95,94,96
+7,Male,1,60,45,50,48
+8,Female,4,88,78,82,85
+9,Male,5,92,85,80,88
+10,Female,3,80,70,75,72
